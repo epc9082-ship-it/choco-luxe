@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHOCO LUXE - Premium Chocolates & Gift Hampers</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fafafa;
+            color: #333;
+        }
+
+        .top-banner {
+            background: #2d2d2d;
+            color: #fff;
+            text-align: center;
+            padding: 0.8rem;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        header {
+            background: #fff;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid #e8e8e8;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #8b4513;
+        }
+
+        .search-wrapper {
+            flex: 1;
+            max-width: 400px;
+        }
+
+        .search-wrapper input {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            background: #f5f5f5;
+            transition: all 0.2s;
+        }
+
+        .search-wrapper input:focus {
+            outline: none;
+            background: #fff;
+            border-color: #8b4513;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .icon-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: #333;
+            position: relative;
+            transition: color 0.2s;
+        }
+
+        .icon-btn:hover {
+            color: #8b4513;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #8b4513;
+            color: #fff;
+            border-radius: 50%;
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+
+        nav {
+            background: #fff;
+            border-bottom: 1px solid #e8e8e8;
+            padding: 0 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 2rem;
+            font-size: 0.9rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            padding: 1rem 0;
+            cursor: pointer;
+            transition: color 0.2s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #8b4513;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #d4a574 0%, #8b4513 100%);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: #fff;
+            margin-bottom: 2rem;
+        }
+
+        .hero-section h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .hero-section p {
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .content-wrapper {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .sidebar {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 4px;
+            height: fit-content;
+            position: sticky;
+            top: 80px;
+        }
+
+        .filter-section {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #e8e8e8;
+            padding-bottom: 1.5rem;
+        }
+
+        .filter-section:last-child {
+            border-bottom: none;
+        }
+
+        .filter-title {
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #2d2d2d;
+            font-size: 0.95rem;
+        }
+
+        .filter-option {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.8rem;
+            cursor: pointer;
+        }
+
+        .filter-option input {
+            margin-right: 0.8rem;
+            cursor: pointer;
+            width: 16px;
+            height: 16px;
+        }
+
+        .filter-option label {
+            cursor: pointer;
+            flex: 1;
+            font-size: 0.9rem;
+        }
+
+        .main-content {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 4px;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #e8e8e8;
+            padding-bottom: 1.5rem;
+        }
+
+        .section-header h2 {
+            font-size: 1.3rem;
+            color: #2d2d2d;
+            font-weight: 600;
+        }
+
+        .sort-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .sort-wrapper label {
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .sort-wrapper select {
+            padding: 0.6rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background: #fff;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-card {
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 4px;
+            overflow: hidden;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 220px;
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .product-info {
+            padding: 1rem;
+        }
+
+        .product-name {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            color: #2d2d2d;
+            line-height: 1.3;
+            min-height: 2.6rem;
+        }
+
+        .product-type {
+            font-size: 0.75rem;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .price-container {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .product-price {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #8b4513;
+        }
+
+        .product-mrp {
+            font-size: 0.85rem;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .discount-badge {
+            background: #ff6b6b;
+            color: #fff;
+            padding: 0.3rem 0.6rem;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .save-amount {
+            font-size: 0.8rem;
+            color: #ff6b6b;
+            font-weight: 600;
+        }
+
+        .add-btn {
+            width: 100%;
+            padding: 0.8rem;
+            background: #8b4513;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+            margin-top: 0.8rem;
+        }
+
+        .add-btn:hover {
+            background: #6d3410;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 2rem;
+            color: #999;
+        }
+
+        .sidebar {
+            position: fixed;
+            right: 0;
+            top: 0;
+            width: 400px;
+            height: 100vh;
+            background: #fff;
+            box-shadow: -2px 0 15px rgba(0, 0, 0, 0.15);
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+            z-index: 200;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-sidebar {
+            position: fixed;
+            right: 0;
+            top: 0;
+            width: 400px;
+            height: 100vh;
+            background: #fff;
+            box-shadow: -2px 0 15px rgba(0, 0, 0, 0.15);
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+            z-index: 200;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-sidebar.active {
+            transform: translateX(0);
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            border-bottom: 1px solid #e8e8e8;
+            background: #f5f5f5;
+        }
+
+        .cart-header h2 {
+            font-size: 1.2rem;
+            color: #2d2d2d;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: #666;
+        }
+
+        .cart-items-list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 1rem 0;
+        }
+
+        .cart-item {
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .cart-item-image {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+            border-radius: 4px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .cart-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cart-item-details {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            font-size: 0.9rem;
+        }
+
+        .cart-item-price {
+            color: #8b4513;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .qty-control {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .qty-btn {
+            background: #f0f0f0;
+            border: none;
+            width: 24px;
+            height: 24px;
+            border-radius: 3px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .qty-btn:hover {
+            background: #e0e0e0;
+        }
+
+        .remove-btn {
+            background: none;
+            border: none;
+            color: #ff6b6b;
+            cursor: pointer;
+            font-size: 0.75rem;
+            text-decoration: underline;
+        }
+
+        .cart-empty {
+            text-align: center;
+            padding: 3rem 1.5rem;
+            color: #999;
+        }
+
+        .cart-footer {
+            border-top: 1px solid #e8e8e8;
+            padding: 1.5rem;
+            background: #f5f5f5;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 1rem;
+            background: #8b4513;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+
+        .checkout-btn:hover {
+            background: #6d3410;
+        }
+
+        .overlay {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: none;
+            z-index: 150;
+        }
+
+        .overlay.active {
+            display: block;
+        }
+
+        .people-also-love {
+            background: #fafafa;
+            padding: 3rem 2rem;
+            margin-top: 2rem;
+        }
+
+        .people-also-love h3 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: #2d2d2d;
+        }
+
+        @media (max-width: 1024px) {
+            .content-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                position: static;
+                sticky: none;
+            }
+
+            .cart-sidebar {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .search-wrapper {
+                max-width: 100%;
+            }
+
+            nav {
+                overflow-x: auto;
+                gap: 1rem;
+            }
+
+            .hero-section h1 {
+                font-size: 1.8rem;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+                gap: 1rem;
+            }
+
+            .cart-sidebar {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-banner">
+        🎁 Premium Chocolates & Gift Hampers | Free Shipping on Orders Above ₹500
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">CHOCO LUXE</div>
+            <div class="search-wrapper">
+                <input type="text" id="searchInput" placeholder="Search chocolates, hampers, cakes...">
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" id="accountBtn">
+                    <i class="far fa-user"></i>
+                </button>
+                <button class="icon-btn" id="cartBtn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <a class="nav-link" data-category="all">All Products</a>
+        <a class="nav-link" data-category="chocolates">Chocolates</a>
+        <a class="nav-link" data-category="hampers">Hampers</a>
+        <a class="nav-link" data-category="cakes">Cakes</a>
+        <a class="nav-link" data-category="gifts">Gift Boxes</a>
+    </nav>
+
+    <div class="hero-section">
+        <h1>Premium Chocolates & Gift Hampers</h1>
+        <p>Handcrafted luxury for every occasion</p>
+    </div>
+
+    <div class="container">
+        <div class="content-wrapper">
+            <div class="sidebar">
+                <div class="filter-section">
+                    <div class="filter-title">Filter by Category</div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="cat-all" value="all" checked>
+                        <label for="cat-all">All Products</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="cat-choco" value="chocolates">
+                        <label for="cat-choco">Chocolates</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="cat-hamper" value="hampers">
+                        <label for="cat-hamper">Hampers</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="cat-cake" value="cakes">
+                        <label for="cat-cake">Cakes</label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-title">Price Range</div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="price-budget" value="0-500">
+                        <label for="price-budget">₹0 - ₹500</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="price-mid" value="500-2000">
+                        <label for="price-mid">₹500 - ₹2000</label>
+                    </div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="price-premium" value="2000+">
+                        <label for="price-premium">₹2000+</label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <div class="filter-title">Discount</div>
+                    <div class="filter-option">
+                        <input type="checkbox" id="discount-any" value="any">
+                        <label for="discount-any">Any Discount</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="section-header">
+                    <h2>Products</h2>
+                    <div class="sort-wrapper">
+                        <label for="sortBy">Sort by:</label>
+                        <select id="sortBy">
+                            <option value="featured">Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="discount">Best Discount</option>
+                            <option value="newest">Newest</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be loaded here -->
+                </div>
+
+                <div class="no-results" id="noResults" style="display: none;">
+                    No products match your criteria. Try adjusting filters.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="people-also-love">
+        <h3>People Also Love</h3>
+        <div class="products-grid" id="recommendedGrid">
+            <!-- Recommended products -->
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-btn" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items-list" id="cartItems">
+            <div class="cart-empty">Your cart is empty</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <script>
+        const products = [
+            { id: 1, name: 'Artistry Large Chocolate Hamper', type: 'hampers', price: 2790, mrp: 3100, image: 'https://picsum.photos/250/250?random=1' },
+            { id: 2, name: 'Artistry Small Chocolate Box', type: 'hampers', price: 1215, mrp: 1350, image: 'https://picsum.photos/250/250?random=2' },
+            { id: 3, name: 'Truffle Pack of 30', type: 'chocolates', price: 1215, mrp: 1350, image: 'https://picsum.photos/250/250?random=3' },
+            { id: 4, name: 'Espresso Tiramisu Cake', type: 'cakes', price: 517.50, mrp: 575, image: 'https://picsum.photos/250/250?random=4' },
+            { id: 5, name: 'Chocolate Mocha Hazelnut', type: 'cakes', price: 855, mrp: 950, image: 'https://picsum.photos/250/250?random=5' },
+            { id: 6, name: 'Classic Choco Coated Cookies', type: 'chocolates', price: 225, mrp: 250, image: 'https://picsum.photos/250/250?random=6' },
+            { id: 7, name: 'Almond Cookie Sticks', type: 'chocolates', price: 315, mrp: 350, image: 'https://picsum.photos/250/250?random=7' },
+            { id: 8, name: 'Premium Hamper Set', type: 'hampers', price: 3500, mrp: 4200, image: 'https://picsum.photos/250/250?random=8' },
+            { id: 9, name: 'Intense Dark 80% Cocoa Bar', type: 'chocolates', price: 315, mrp: 350, image: 'https://picsum.photos/250/250?random=9' },
+            { id: 10, name: 'Tropical Mango Cake', type: 'cakes', price: 720, mrp: 800, image: 'https://picsum.photos/250/250?random=10' },
+            { id: 11, name: 'Pistachio Cookie Sticks', type: 'chocolates', price: 337.50, mrp: 375, image: 'https://picsum.photos/250/250?random=11' },
+            { id: 12, name: 'Luxury Gifting Hamper', type: 'gifts', price: 2000, mrp: 2500, image: 'https://picsum.photos/250/250?random=12' },
+            { id: 13, name: 'Dark Chocolate Truffles', type: 'chocolates', price: 450, mrp: 500, image: 'https://picsum.photos/250/250?random=13' },
+            { id: 14, name: 'Wedding Gift Hamper', type: 'hampers', price: 5999, mrp: 7200, image: 'https://picsum.photos/250/250?random=14' },
+            { id: 15, name: 'Birthday Cake Special', type: 'cakes', price: 1299, mrp: 1500, image: 'https://picsum.photos/250/250?random=15' },
+            { id: 16, name: 'Chocolate Bar Collection', type: 'gifts', price: 899, mrp: 1100, image: 'https://picsum.photos/250/250?random=16' },
+        ];
+
+        let cart = [];
+        let filteredProducts = [...products];
+
+        const productsGrid = document.getElementById('productsGrid');
+        const recommendedGrid = document.getElementById('recommendedGrid');
+        const cartBtn = document.getElementById('cartBtn');
+        const closeCart = document.getElementById('closeCart');
+        const cartSidebar = document.getElementById('cartSidebar');
+        const overlay = document.getElementById('overlay');
+        const searchInput = document.getElementById('searchInput');
+        const sortSelect = document.getElementById('sortBy');
+        const categoryCheckboxes = document.querySelectorAll('.filter-section:first-child input');
+        const priceCheckboxes = document.querySelectorAll('.filter-section:nth-child(2) input');
+        const noResults = document.getElementById('noResults');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function getDiscount(price, mrp) {
+            return Math.round(((mrp - price) / mrp) * 100);
+        }
+
+        function getSaveAmount(price, mrp) {
+            return Math.round(mrp - price);
+        }
+
+        function renderProducts(productsToRender = filteredProducts) {
+            if (productsToRender.length === 0) {
+                productsGrid.innerHTML = '';
+                noResults.style.display = 'block';
+                return;
+            }
+
+            noResults.style.display = 'none';
+            productsGrid.innerHTML = productsToRender.map(product => `
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-type">${product.type}</div>
+                        <div class="product-name">${product.name}</div>
+                        <div class="price-container">
+                            <span class="product-price">₹${product.price}</span>
+                            <span class="product-mrp">₹${product.mrp}</span>
+                            <span class="discount-badge">${getDiscount(product.price, product.mrp)}% OFF</span>
+                        </div>
+                        <div class="save-amount">Save ₹${getSaveAmount(product.price, product.mrp)}</div>
+                        <button class="add-btn" onclick="addToCart(${product.id})">Add to Bag</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderRecommended() {
+            const recommended = products.slice(0, 6);
+            recommendedGrid.innerHTML = recommended.map(product => `
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="${product.image}" alt="${product.name}" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-type">${product.type}</div>
+                        <div class="product-name">${product.name}</div>
+                        <div class="price-container">
+                            <span class="product-price">₹${product.price}</span>
+                            <span class="product-mrp">₹${product.mrp}</span>
+                        </div>
+                        <button class="add-btn" onclick="addToCart(${product.id})">Add to Bag</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterProducts() {
+            let filtered = [...products];
+
+            // Search filter
+            const searchTerm = searchInput.value.toLowerCase();
+            if (searchTerm) {
+                filtered = filtered.filter(p => p.name.toLowerCase().includes(searchTerm));
+            }
+
+            // Category filter
+            const selectedCategories = Array.from(categoryCheckboxes)
+                .filter(cb => cb.checked)
+                .map(cb => cb.value);
+            if (selectedCategories.length > 0 && !selectedCategories.includes('all')) {
+                filtered = filtered.filter(p => selectedCategories.includes(p.type));
+            }
+
+            // Price filter
+            const selectedPrices = Array.from(priceCheckboxes)
+                .filter(cb => cb.checked)
+                .map(cb => cb.value);
+            if (selectedPrices.length > 0) {
+                filtered = filtered.filter(p => {
+                    for (let range of selectedPrices) {
+                        if (range === 'any') return true;
+                        if (range === '0-500' && p.price <= 500) return true;
+                        if (range === '500-2000' && p.price > 500 && p.price <= 2000) return true;
+                        if (range === '2000+' && p.price > 2000) return true;
+                    }
+                    return false;
+                });
+            }
+
+            filteredProducts = filtered;
+            sortProducts();
+        }
+
+        function sortProducts() {
+            let sorted = [...filteredProducts];
+            const sortValue = sortSelect.value;
+
+            if (sortValue === 'price-low') {
+                sorted.sort((a, b) => a.price - b.price);
+            } else if (sortValue === 'price-high') {
+                sorted.sort((a, b) => b.price - a.price);
+            } else if (sortValue === 'discount') {
+                sorted.sort((a, b) => getDiscount(b.price, b.mrp) - getDiscount(a.price, a.mrp));
+            } else if (sortValue === 'newest') {
+                sorted = sorted.reverse();
+            }
+
+            renderProducts(sorted);
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const existingItem = cart.find(item => item.id === productId);
+
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ ...product, quantity: 1 });
+            }
+            updateCart();
+        }
+
+        function removeFromCart(productId) {
+            cart = cart.filter(item => item.id !== productId);
+            updateCart();
+        }
+
+        function updateQuantity(productId, quantity) {
+            const item = cart.find(item => item.id === productId);
+            if (item) {
+                item.quantity = Math.max(1, quantity);
+                updateCart();
+            }
+        }
+
+        function updateCart() {
+            const cartCount = document.getElementById('cartCount');
+            const cartItems = document.getElementById('cartItems');
+            const cartTotal = document.getElementById('cartTotal');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<div class="cart-empty">Your cart is empty</div>';
+                cartTotal.textContent = '₹0';
+            } else {
+                cartItems.innerHTML = cart.map(item => `
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="${item.image}" alt="${item.name}">
+                        </div>
+                        <div class="cart-item-details">
+                            <div class="cart-item-name">${item.name}</div>
+                            <div class="cart-item-price">₹${item.price} × ${item.quantity}</div>
+                            <div class="qty-control">
+                                <button class="qty-btn" onclick="updateQuantity(${item.id}, ${item.quantity - 1})">−</button>
+                                <span>${item.quantity}</span>
+                                <button class="qty-btn" onclick="updateQuantity(${item.id}, ${item.quantity + 1})">+</button>
+                                <button class="remove-btn" onclick="removeFromCart(${item.id})">Remove</button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+
+                const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+                cartTotal.textContent = '₹' + total.toFixed(0);
+            }
+        }
+
+        // Event listeners
+        cartBtn.addEventListener('click', () => {
+            cartSidebar.classList.add('active');
+            overlay.classList.add('active');
+        });
+
+        closeCart.addEventListener('click', () => {
+            cartSidebar.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+
+        overlay.addEventListener('click', () => {
+            cartSidebar.classList.remove('active');
+            overlay.classList.remove('active');
+        });
+
+        searchInput.addEventListener('input', filterProducts);
+        sortSelect.addEventListener('change', sortProducts);
+
+        categoryCheckboxes.forEach(cb => cb.addEventListener('change', filterProducts));
+        priceCheckboxes.forEach(cb => cb.addEventListener('change', filterProducts));
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                const category = link.dataset.category;
+                searchInput.value = '';
+                categoryCheckboxes.forEach(cb => cb.checked = false);
+                if (category === 'all') {
+                    document.getElementById('cat-all').checked = true;
+                    filteredProducts = [...products];
+                } else {
+                    filteredProducts = products.filter(p => p.type === category);
+                }
+                sortProducts();
+            });
+        });
+
+        // Initial render
+        renderProducts();
+        renderRecommended();
+    </script>
+</body>
+</html>
